@@ -41,10 +41,3 @@ Konfigurasi cepat:
 Catatan:
 
 - File konfigurasi IDE (mis. .iml, .idea) dan hasil build tidak akan dimasukkan ke repo karena diabaikan oleh `.gitignore`.
-
-Lisensi:
--- (Tambahkan lisensi jika diperlukan)
-
-Kontak:
-
-- Pemilik proyek / maintainer: (tambahkan info jika perlu)
